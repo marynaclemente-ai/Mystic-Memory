@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mystic Memory</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <p class="subtitle">JOGO DA MEMÓRIA</p>
+
+            <h1>Mystic Memory</h1>
+
+            <p class="description">
+                Encontre todos os pares e teste sua memória.
+            </p>
+        </header>
+
+
+        <section class="game-info">
+
+            <div class="info-box">
+                <span class="info-label">Pares</span>
+                <strong id="pairs">0 / 10</strong>
+            </div>
+
+            <div class="info-box">
+                <span class="info-label">Tentativas</span>
+                <strong id="attempts">0</strong>
+            </div>
+
+            <div class="info-box">
+                <span class="info-label">Tempo</span>
+                <strong id="timer">00:00</strong>
+            </div>
+
+        </section>
+
+
+        <section id="game-board" class="game-board">
+            <!-- As 20 cartas serão criadas automaticamente pelo JavaScript -->
+        </section>
+
+
+        <button id="restart-button" class="restart-button">
+            ↻ Reiniciar jogo
+        </button>
+
+    </main>
+
+
+    <div id="win-message" class="win-message hidden">
+
+        <div class="win-card">
+
+            <span class="win-icon">✦</span>
+
+            <h2>Parabéns!</h2>
+
+            <p>
+                Você encontrou todos os pares!
+            </p>
+
+            <div class="final-score">
+
+                <span>Tentativas</span>
+
+                <strong id="final-attempts">0</strong>
+
+            </div>
+
+
+            <div class="final-score">
+
+                <span>Tempo</span>
+
+                <strong id="final-time">00:00</strong>
+
+            </div>
+
+
+            <button id="play-again-button" class="restart-button">
+                Jogar novamente
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
